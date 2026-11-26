@@ -14,6 +14,8 @@ I build production AI products end to end: RAG systems, AI agents and workflow a
 
 ### Open source and side projects
 
+- **[Multi-Tenant RAG Chatbot](https://github.com/Muhammad-Danyal353/multi-tenant-rag-chatbot)**: RAG chatbot platform backend with hybrid search (Qdrant vectors + BM25 + RRF), multi-tenancy, RBAC, embeddable widget, audit logs and billing.
+- **[Audio Transcription Service](https://github.com/Muhammad-Danyal353/audio-transcription-service)**: containerized microservice for vocal separation (Demucs), VAD, speaker diarization and Whisper transcription behind a FastAPI API.
 - **[Employee Management System](https://github.com/Muhammad-Danyal353/Employee-Management-System)**: Angular + TypeScript SaaS application.
 - **[Content-Search-Tool](https://github.com/Muhammad-Danyal353/Content-Search-Tool)**: search words and phrases across PDF, Word, Markdown, Python and notebook files.
 
