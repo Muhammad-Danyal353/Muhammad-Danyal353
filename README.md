@@ -30,4 +30,4 @@ I build production AI products end to end: RAG systems, AI agents and workflow a
 
 [LinkedIn](https://www.linkedin.com/in/hafiz-daniyal/) · [Portfolio](https://danyalsajid.netlify.app/) · danyalsajid000@gmail.com
 
-Certification: Deep Learning Specialization (Coursera)
+Certification: [Deep Learning Specialization (Coursera)](https://www.credly.com/badges/261cf714-332f-45b5-bc2a-9778026b43e8)
